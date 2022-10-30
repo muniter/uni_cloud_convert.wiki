@@ -1,3 +1,7 @@
-Ver video de entrega en Stream
+Entrega 1: Local
 
-[link al video](https://uniandes-my.sharepoint.com/:v:/g/personal/r_lugoq_uniandes_edu_co/EazRzec2zt1KuvF5skT2pcYBX3dBBccv91_sNENHSKkSQA?e=jrCCL7)
+[ver video entrega 1](https://uniandes-my.sharepoint.com/:v:/g/personal/r_lugoq_uniandes_edu_co/EazRzec2zt1KuvF5skT2pcYBX3dBBccv91_sNENHSKkSQA?e=jrCCL7)
+
+Entrega 2: GCP
+
+[ver video entrega 2](https://uniandes-my.sharepoint.com/:v:/g/personal/r_lugoq_uniandes_edu_co/ER1e6gIe0otOhTB-SvqnragBlvOW3jjzI3w4a57wtLIh0A?e=7lcBHh)
