@@ -9,3 +9,7 @@ Entrega 2: GCP
 Entrega 3: Autoscaling
 
 * ## [ver video entrega 3](https://uniandes-my.sharepoint.com/:v:/g/personal/r_lugoq_uniandes_edu_co/EV-LnrN-ZpBEt8dMym5EksEB5WkCbMoooGtqKNvcv97MpQ?e=WM2iHE)
+
+Entrega 4: Autoscaling converter (workers) + Pub/sub
+
+* ## [ver video entrega 4](https://uniandes-my.sharepoint.com/:v:/g/personal/r_lugoq_uniandes_edu_co/Ebzr86zgx2VFsjUAMESb_WgB4jIebbz795QxE0P9XhbvIg?e=FoPaYs)
